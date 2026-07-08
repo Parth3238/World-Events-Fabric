@@ -1,0 +1,34 @@
+# Gradle
+.gradle/
+build/
+out/
+run/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Local runtime artifacts
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Build output files
+*.txt
+
+# Dev/utility scripts
+*.bat
+!gradlew.bat
+*.py

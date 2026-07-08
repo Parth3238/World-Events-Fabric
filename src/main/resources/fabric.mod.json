@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "world-events",
+  "version": "${version}",
+  "name": "World Events",
+  "description": "Random server-side world events like Meteor Crashes and Blood Moons.",
+  "authors": ["Parth Agrawal"],
+  "contact": {
+    "homepage": "https://github.com/<Parth3238>/world-events",
+    "sources": "https://github.com/<Parth3238>/world-events",
+    "issues": "https://github.com/<Parth3238>/world-events/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/world-events/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.yourname.worldevents.WorldEventsMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
