@@ -42,9 +42,13 @@ Requirements:
 | `/worldevents list` | List available events and their enabled state |
 | `/worldevents info` | Show detailed event information |
 
-## Screenshots
+## 🎥 Gameplay Showcase
 
-Screenshots will be added soon.
+Watch the complete 7-minute gameplay showcase here:
+
+📺 **Gameplay Video:**
+https://www.youtube.com/watch?v=lb85STqVBNk
+
 
 ## Roadmap
 
